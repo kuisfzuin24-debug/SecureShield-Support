@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SecureShield Support</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+body{background:#f7f7f7;color:#222;}
+
+/* NAVBAR */
+.navbar{
+    background:#1f1f1f;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+}
+.logo img{width:100px;}
+.nav-links{display:flex;gap:20px;}
+.nav-links a{color:#fff;text-decoration:none;}
+.call-btn{
+    background:#ffcc00;
+    padding:10px 16px;
+    border-radius:5px;
+    text-decoration:none;
+    color:#000;
+    font-weight:600;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:120px 20px;
+    
+    /* BACKGROUND IMAGE */
+    background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('slider.jpg');
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:#fff; /* important for contrast */
+}
+.hero h1{font-size:42px;margin-bottom:15px;}
+.hero p{margin-bottom:20px;}
+
+.btn{
+    background:#222;
+    color:#fff;
+    padding:14px 28px;
+    border-radius:6px;
+    text-decoration:none;
+}
+
+.mini{font-size:14px;margin-top:40px;display:block;}
+
+/* SERVICES */
+/* SERVICES PREMIUM */
+.services-pro{
+    display:flex;
+    gap:50px;
+    padding:90px 30px;
+    flex-wrap:wrap;
+    align-items:center;
+}
+
+/* LEFT SIDE */
+.services-left{
+    flex:1;
+    min-width:300px;
+}
+
+.services-left h2{
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+.services-left .sub{
+    color:#555;
+    margin-bottom:20px;
+}
+
+.service-cta{
+    display:inline-block;
+    background:#ffcc00;
+    color:#000;
+    padding:14px 26px;
+    border-radius:6px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* RIGHT SIDE */
+.services-right{
+    flex:1;
+    min-width:300px;
+}
+
+.service-item{
+    display:flex;
+    gap:15px;
+    margin-bottom:25px;
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.icon{
+    font-size:26px;
+    color:#ffcc00;
+    min-width:40px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.services-pro{
+    flex-direction:column;
+    text-align:center;
+}
+
+.service-item{
+    flex-direction:column;
+    text-align:center;
+}
+}
+
+/* PROCESS */
+.process{
+    padding:80px 30px;
+    text-align:center;
+}
+.process-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+.step{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+.step span{
+    background:#ffcc00;
+    padding:10px 15px;
+    border-radius:50%;
+    font-weight:bold;
+}
+
+/* STATS */
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    background:#222;
+    color:#fff;
+    text-align:center;
+    padding:60px 20px;
+}
+.stat-box h2{
+    color:#ffcc00;
+    font-size:36px;
+}
+
+/* SPLIT */
+.split{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    padding:80px 30px;
+    flex-wrap:wrap;
+}
+.split img{
+    width:450px;
+    max-width:100%;
+    border-radius:10px;
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+    padding:80px 20px;
+}
+.call-main{
+    display:inline-block;
+    margin-top:20px;
+    background:#ffcc00;
+    padding:14px 26px;
+    border-radius:6px;
+    color:#000;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* FOOTER */
+.footer{
+    background:#1f1f1f;
+    color:#aaa;
+    text-align:center;
+    padding:20px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.nav-links{display:none;}
+.split{flex-direction:column;text-align:center;}
+}
+/* MENU TOGGLE */
+.menu-toggle{
+    display:none;
+    font-size:26px;
+    color:#fff;
+    cursor:pointer;
+}
+
+/* MOBILE NAV FIX */
+@media(max-width:768px){
+
+.nav-links{
+    position:absolute;
+    top:65px;
+    left:0;
+    width:100%;
+    background:#1f1f1f;
+    flex-direction:column;
+    display:none;
+    text-align:center;
+}
+
+.nav-links a{
+    padding:15px;
+    border-top:1px solid #333;
+}
+
+.nav-links.active{
+    display:flex;
+}
+
+.menu-toggle{
+    display:block;
+}
+
+.call-btn{
+    display:none;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+
+    <div class="logo">
+        <img src="whitelogo.png">
+    </div>
+
+    <!-- MENU TOGGLE -->
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <div class="nav-links" id="menu">
+        <a href="#">Home</a>
+        <a href="#">Support</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <a href="tel:+1-877-348-1417" class="call-btn">+1 (877) 348-1417</a>
+
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Reliable Antivirus Support Services</h1>
+    <p>Fix issues, remove threats, and secure your devices with expert help.</p>
+
+    <a href="tel:+1-877-348-1417" class="btn">Call +1 (877) 348-1417</a> <br>
+    <span class="mini">Available 24/7 • Instant Assistance</span>
+</div>
+
+<!-- SERVICES - PREMIUM LAYOUT -->
+<div class="services-pro">
+
+    <div class="services-left">
+        <h2>Comprehensive Security Services</h2>
+        <p class="sub">
+            We provide complete protection solutions to keep your devices secure, fast, and threat-free.
+        </p>
+
+        <a href="tel:+1-877-348-1417" class="service-cta">
+            Get Help Now: +1 (877) 348-1417
+        </a>
+    </div>
+
+    <div class="services-right">
+
+        <div class="service-item">
+            <div class="icon"><i class="fa-solid fa-shield-virus"></i></div>
+            <div>
+                <h3>Virus & Malware Removal</h3>
+                <p>Detect and eliminate harmful threats from your system quickly and safely.</p>
+            </div>
+        </div>
+
+        <div class="service-item">
+            <div class="icon"><i class="fa-solid fa-laptop-medical"></i></div>
+            <div>
+                <h3>Antivirus Installation</h3>
+                <p>Complete setup and configuration for maximum protection and performance.</p>
+            </div>
+        </div>
+
+        <div class="service-item">
+            <div class="icon"><i class="fa-solid fa-gauge-high"></i></div>
+            <div>
+                <h3>System Optimization</h3>
+                <p>Improve speed, fix errors, and enhance overall system performance.</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- PROCESS -->
+<div class="process">
+    <h2>How It Works</h2>
+
+    <div class="process-grid">
+        <div class="step">
+            <span>1</span>
+            <h3>Call Support</h3>
+            <p>Contact our team instantly.</p>
+        </div>
+
+        <div class="step">
+            <span>2</span>
+            <h3>Diagnose Issue</h3>
+            <p>We find the problem quickly.</p>
+        </div>
+
+        <div class="step">
+            <span>3</span>
+            <h3>Fix Problem</h3>
+            <p>Your device is secured and optimized.</p>
+        </div>
+    </div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+    <div class="stat-box">
+        <h2>10K+</h2>
+        <p>Customers Helped</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>98%</h2>
+        <p>Satisfaction Rate</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>24/7</h2>
+        <p>Support</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>5★</h2>
+        <p>Ratings</p>
+    </div>
+</div>
+
+<!-- SPLIT -->
+<div class="split">
+    <img src="virus.png">
+    <div>
+        <h2>Keep Your Devices Protected</h2>
+        <p>Our team ensures your systems stay secure with reliable support and proactive solutions.</p>
+    </div>
+</div>
+
+<!-- CONTACT -->
+<div class="contact">
+    <h2>Need Help Now?</h2>
+    <p>Call our support team for immediate assistance.</p>
+
+    <a href="tel:+1-877-348-1417" class="call-main">
+        +1 (877) 348-1417
+    </a>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>© 2026 SecureShield Support</p>
+</div>
+<script>
+function toggleMenu(){
+    document.getElementById("menu").classList.toggle("active");
+}
+</script>
+</body>
+</html>
